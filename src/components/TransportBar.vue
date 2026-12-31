@@ -22,6 +22,8 @@ let lengthInSecond = ref(0);
 
 let muted = ref(false);
 
+let manualPauseTimout;
+
 let seekBarInterval = setInterval(() => {
   const sb = document.getElementById('seekbar');
   const item1 = document.getElementsByClassName('item1')[0];
@@ -70,6 +72,15 @@ let sepSelectInterval = setInterval(() => {
   }
 }, 30);
 
+// Every second, resent the pause instruction
+// Mitigates exploit where bluetooth headsets can interface directly with the YouTube player
+let manualPauseInterval = setInterval(() => {
+  if (!isPlaying.value)
+  {
+    player.StopMusic(StartTime);
+  }
+}, 1000);
+
 onMounted(()=>{
   if(SelectedMusic.url.indexOf("soundcloud.com") !== -1)
     player = new SoundcloudPlayer(SelectedMusic.url);
@@ -113,6 +124,7 @@ onUnmounted(()=>{
   sessionStorage.setItem('volume', JSON.stringify(volume.value));
   clearInterval(seekBarInterval);
   clearInterval(sepSelectInterval);
+  clearInterval(manualPauseInterval);
   Stop();
   player.Destroy();
 })
@@ -141,6 +153,11 @@ function Play(){
     player.PlayMusic(StartTime, settings["times"][currentGameState.value.guess] / (infiniteEnabled.value && criticalEnabled.value ? 2 : 1), null, ()=>{
       Stop();
     });
+    // If twice the duration passes, force a stop
+    // Mitigates issues with bluetooth headsets interfacing directly with the YouTube player
+    manualPauseTimout = setTimeout(() =>{
+      Stop();
+    }, settings["times"][currentGameState.value.guess] * 2000);
   }
 
   icon.classList.add("playing");
@@ -154,6 +171,7 @@ function Stop(){
   isPlaying.value = false;
 
   player.StopMusic(StartTime);
+  clearTimeout(manualPauseTimout);
 
   icon.classList.remove("playing");
 
@@ -233,7 +251,7 @@ function mute(){
             </div>
           </div>
           <div class="item3">
-            <button id="play-button" @click="ButtonClick" :class="{ 'not-allowed': criticalPlayed > currentGameState.guess }">
+            <button id="play-button" @click="ButtonClick" :class="{ 'not-allowed': criticalPlayed > currentGameState.guess && !currentGameState.isFinished }">
               <div class="border">
                 <div id="icon">
                   <IconPlay v-if="!isPlaying"/>

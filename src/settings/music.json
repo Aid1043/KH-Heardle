@@ -3097,8 +3097,8 @@
     "title": "Sanctuary -opening version-",
     "media": "KHII",
     "media-display": "Kingdom Hearts II",
-    "url": "https://www.youtube.com/watch?v=S6xlBknrXHY",
-    "duration": 265,
+    "url": "https://www.youtube.com/watch?v=xfLaUGusWro",
+    "duration": 256,
     "tags": {
       "title": "Passion / Sanctuary",
       "year": 2005,
@@ -9493,7 +9493,7 @@
       "arranger": "Nobuko Toda"
     },
     "status": "ost",
-    "note": "The boss theme of Chernabog, originally composed by Modest Mussorgsky and later featured in Fantasia. This recording is also used in HD 1.5 ReMIX.",
+    "note": "The boss theme of Chernabog, originally composed by Modest Mussorgsky and later featured in Fantasia. This recording is also used in HD 1.5 ReMIX (with the intro cross-faded to be shorter).",
     "wiki": "https://www.khwiki.com/A_Night_on_the_Bare_Mountain",
     "daily": true
   },
@@ -14238,7 +14238,7 @@
       "title": "Go! Go! Rumble Racer",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "The theme of the Cherry Flan mini-game.",
@@ -14698,7 +14698,7 @@
       "title": "The Encounter",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "An event battle theme for the Metal Troll Heartless.",
@@ -14783,7 +14783,7 @@
       "title": "Hero Upgrade",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "A cutscene track for after the shugyo with Big Hero 6. It incorporates elements of \"Hand in Hand\" and \"Dearly Beloved\".",
@@ -14834,7 +14834,7 @@
       "title": "Baymax Rebooted",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "A combination of two cutscene tracks for the defeat of Dark Baymax and the conclusion of San Fransokyo. The first part is an arrangement of \"Distant From You\", and the second part is an arrangement of \"Link to All\".",
@@ -14851,7 +14851,7 @@
       "title": "Aqua",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "The boss theme of Anti-Aqua.",
@@ -15038,7 +15038,7 @@
       "title": "Rise of the Union",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "The theme of the \"Light of the Past\" sequence against the Demon Tide tornado. It is an arrangement of \"The Key of Light\" with elements of \"Dearly Beloved\".",
@@ -15123,7 +15123,7 @@
       "title": "Chains to Bonds",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "ost",
     "note": "A cutscene arrangement of \"Destiny's Union\" for the reunion of Terra, Ventus, and Aqua.",
@@ -16771,7 +16771,7 @@
       "title": "Unnamed",
       "year": 2019,
       "game": "KHIII",
-      "arranger": "Yoshiki Nakamura"
+      "arranger": "Yoshinori Nakamura"
     },
     "status": "unnamed",
     "note": "A cutscene track for Hiro and Sora's conversation on the San Fransokyo bridge. The piano line is identical to \"Baymax Rebooted\".",
@@ -17650,10 +17650,10 @@
       "title": "Dearly Beloved",
       "year": 2022,
       "game": "KHML",
-      "arranger": "Tomomichi Takeoka"
+      "arranger": "Yoko Shimomura, Tomomichi Takeoka"
     },
     "status": "ost",
-    "note": "The trailer theme and main theme of Missing-Link. It is the first pieced (co-)arranged by Tomomichi Takeoka.",
+    "note": "The trailer theme and main theme of Missing-Link. It is the first piece (co-)arranged by Tomomichi Takeoka.",
     "wiki": "https://www.khwiki.com/Dearly_Beloved",
     "daily": true
   },
@@ -18850,6 +18850,42 @@
     "daily": true
   },
   {
+    "title": "Dearly Beloved [Encore]",
+    "media": "First Breath",
+    "media-display": "Kingdom Hearts Concert -First Breath-",
+    "url": "https://soundcloud.com/potastic-fansubs-67869891/kingdom-hearts-first-breath-2nd-part",
+    "start": 3266.0,
+    "duration": 192,
+    "tags": {
+      "title": "Dearly Beloved",
+      "year": 2016,
+      "game": "Concerts/Albums",
+      "arranger": "Kaoru Wada"
+    },
+    "status": "ost",
+    "note": "The first encore of the First Breath concert, excluded from the album. This predates the Melody of Memory version by 4 years. Shimomura herself played the piano in the concert.",
+    "wiki": "https://www.khwiki.com/Dearly_Beloved",
+    "daily": true
+  },
+  {
+    "title": "Hikari -KINGDOM Orchestra Instrumental Version-",
+    "media": "First Breath",
+    "media-display": "Kingdom Hearts Concert -First Breath-",
+    "url": "https://soundcloud.com/potastic-fansubs-67869891/kingdom-hearts-first-breath-2nd-part",
+    "start": 3540.0,
+    "duration": 226,
+    "tags": {
+      "title": "Hikari -KINGDOM Orchestra Instrumental Version-",
+      "year": 2016,
+      "game": "Concerts/Albums",
+      "arranger": "Kaoru Wada"
+    },
+    "status": "ost",
+    "note": "The second encore of the First Breath concert, excluded from the album. Unlike other performances, this is a wind orchestra (no strings).",
+    "wiki": "https://www.khwiki.com/Simple_and_Clean",
+    "daily": false
+  },
+  {
     "title": "Hikari -KINGDOM Orchestra Instrumental Version-",
     "media": "World Tour",
     "media-display": "Kingdom Hearts Orchestra -World Tour-",
@@ -19503,6 +19539,24 @@
     "daily": false
   },
   {
+    "title": "Dearly Beloved -Swing Version-",
+    "media": "TGS 2020",
+    "media-display": "Tokyo Game Show 2020",
+    "url": "https://www.youtube.com/watch?v=W8IEwpZb97w",
+    "start": 1.0,
+    "duration": 97,
+    "tags": {
+      "title": "Dearly Beloved",
+      "year": 2020,
+      "game": "Concerts/Albums",
+      "arranger": "Shinya Kiyozuka"
+    },
+    "status": "ost",
+    "note": "A piano arrangement performed at the Square Enix Present panel at TGS 2020, based on the then-upcoming Melody of Memory.",
+    "wiki": "https://www.khwiki.com/Dearly_Beloved",
+    "daily": false
+  },
+  {
     "title": "Hikari -KINGDOM Orchestra Instrumental Version-",
     "media": "20th Anniversary",
     "media-display": "Kingdom Hearts 20th Anniversary Event",
@@ -19905,8 +19959,8 @@
     "title": "TWISTER -KINGDOM REMIX-",
     "media": "TWEWY",
     "media-display": "The World Ends with You -Solo Remix-",
-    "url": "https://www.youtube.com/watch?v=9ouSjzI5KFU",
-    "duration": 331,
+    "url": "https://www.youtube.com/watch?v=0xLpWQ0us54",
+    "duration": 332,
     "tags": {
       "title": "TWISTER",
       "year": 2012,
@@ -19922,7 +19976,7 @@
     "title": "CALLING -KINGDOM MIX- (Live Ver.)",
     "media": "TWEWY",
     "media-display": "The World Ends With You 5th Anniversary Live -Crossover-",
-    "url": "https://www.youtube.com/watch?v=i9vHJ4ZgvYQ",
+    "url": "https://www.youtube.com/watch?v=j0MsPyJ0110",
     "duration": 261,
     "tags": {
       "title": "CALLING",
@@ -19956,7 +20010,7 @@
     "title": "SOMEDAY -KINGDOM MIX JP Ver.-",
     "media": "TWEWY",
     "media-display": "The World Ends with You -LIVE Remix-",
-    "url": "https://www.youtube.com/watch?v=s3SI1K6k48c",
+    "url": "https://www.youtube.com/watch?v=GfqixTGsk08",
     "duration": 270,
     "tags": {
       "title": "SOMEDAY",
